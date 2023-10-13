@@ -12,3 +12,5 @@ chmod +x apache.sh <br>
  sudo iptables -L -n --line-numbers<br>
 
 **Link to code:**
+https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/blob/main/apachelinux.sh
+https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/blob/main/apachewindows.ps1
