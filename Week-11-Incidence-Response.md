@@ -10,23 +10,6 @@ https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/assets/89802550
 
 https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/assets/89802550/1a281b89-9be8-4e96-a1cd-355e6a64f822
 
-NEW
-
-
-
-
-https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/assets/89802550/992cbdf8-769d-4365-a0ea-86d1a410ee5b
-
-
-
-https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/assets/89802550/7680dfcc-16d1-4853-b853-0f3b4dcf5c50
-
-
-
-https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/assets/89802550/1d6e93e7-dac7-480a-860c-582cbe9506f9
-
-
-
 
 ### **Code**
 * https://github.com/Annabelly22/Automation-and-Scripting-SYS-320-/blob/main/test.ps1
